@@ -1,0 +1,1758 @@
+{
+  "hotel_time": "21:59",
+  "updated_at": "2026-12-23T15:11:58",
+  "notice": {
+    "active_texts": [
+      "The lift now stops at floor 2 and goes no higher. It will be fixed tomorrow. Nobody with a child should have to use the stairs. Move anyone this affects by 16:53, and follow the same rule for everyone who arrives later."
+    ],
+    "reason": "lift floor restriction",
+    "blocked_rooms": [
+      301,
+      302,
+      303,
+      304,
+      305,
+      401,
+      402,
+      403,
+      404,
+      405
+    ],
+    "vacate": true,
+    "deadline": "16:53",
+    "unblock_at": null,
+    "max_cleaners": null,
+    "repairer_available": true
+  },
+  "pools": {
+    "available": [],
+    "assigned": {
+      "B7130": 105,
+      "B7133": 205,
+      "B7142": 201,
+      "B7149": 202,
+      "B7152": 102,
+      "B7225": 104,
+      "B7228": 103,
+      "B7243": 204,
+      "B7244": 203,
+      "B7249": 101
+    },
+    "holds_waiting_clean": {},
+    "dirty": [],
+    "cleaning": [],
+    "repair": [],
+    "blocked": [
+      301,
+      302,
+      303,
+      304,
+      305,
+      401,
+      402,
+      403,
+      404,
+      405
+    ]
+  },
+  "rooms": {
+    "101": {
+      "floor": 1,
+      "type": "single",
+      "status": "occupied",
+      "tags": [
+        "step_free"
+      ],
+      "clean": true,
+      "cleaner_inside": false,
+      "occupied_by": "B7249",
+      "assigned_to": "B7249",
+      "guest_name": "Farid Vargas",
+      "blocked_until": null,
+      "dirty_since": null,
+      "reason": null
+    },
+    "102": {
+      "floor": 1,
+      "type": "single",
+      "status": "occupied",
+      "tags": [
+        "step_free"
+      ],
+      "clean": true,
+      "cleaner_inside": false,
+      "occupied_by": "B7152",
+      "assigned_to": "B7152",
+      "guest_name": "Quentin Quinn",
+      "blocked_until": null,
+      "dirty_since": null,
+      "reason": null
+    },
+    "103": {
+      "floor": 1,
+      "type": "double",
+      "status": "occupied",
+      "tags": [
+        "step_free"
+      ],
+      "clean": true,
+      "cleaner_inside": false,
+      "occupied_by": "B7228",
+      "assigned_to": "B7228",
+      "guest_name": "Zoe Brown",
+      "blocked_until": null,
+      "dirty_since": null,
+      "reason": null
+    },
+    "104": {
+      "floor": 1,
+      "type": "double",
+      "status": "occupied",
+      "tags": [
+        "step_free"
+      ],
+      "clean": true,
+      "cleaner_inside": false,
+      "occupied_by": "B7225",
+      "assigned_to": "B7225",
+      "guest_name": "Vera Costa",
+      "blocked_until": null,
+      "dirty_since": null,
+      "reason": null
+    },
+    "105": {
+      "floor": 1,
+      "type": "family",
+      "status": "occupied",
+      "tags": [
+        "step_free"
+      ],
+      "clean": true,
+      "cleaner_inside": false,
+      "occupied_by": "B7130",
+      "assigned_to": "B7130",
+      "guest_name": "Hugo Walker",
+      "blocked_until": null,
+      "dirty_since": null,
+      "reason": null
+    },
+    "201": {
+      "floor": 2,
+      "type": "single",
+      "status": "occupied",
+      "tags": [],
+      "clean": true,
+      "cleaner_inside": false,
+      "occupied_by": "B7142",
+      "assigned_to": "B7142",
+      "guest_name": "Umar Rossi",
+      "blocked_until": null,
+      "dirty_since": null,
+      "reason": null
+    },
+    "202": {
+      "floor": 2,
+      "type": "single",
+      "status": "occupied",
+      "tags": [],
+      "clean": true,
+      "cleaner_inside": false,
+      "occupied_by": "B7149",
+      "assigned_to": "B7149",
+      "guest_name": "Liam Zhang",
+      "blocked_until": null,
+      "dirty_since": null,
+      "reason": null
+    },
+    "203": {
+      "floor": 2,
+      "type": "double",
+      "status": "occupied",
+      "tags": [],
+      "clean": true,
+      "cleaner_inside": false,
+      "occupied_by": "B7244",
+      "assigned_to": "B7244",
+      "guest_name": "Priya Khan",
+      "blocked_until": null,
+      "dirty_since": null,
+      "reason": null
+    },
+    "204": {
+      "floor": 2,
+      "type": "double",
+      "status": "occupied",
+      "tags": [],
+      "clean": true,
+      "cleaner_inside": false,
+      "occupied_by": "B7243",
+      "assigned_to": "B7243",
+      "guest_name": "Noah Vargas",
+      "blocked_until": null,
+      "dirty_since": null,
+      "reason": null
+    },
+    "205": {
+      "floor": 2,
+      "type": "family",
+      "status": "occupied",
+      "tags": [],
+      "clean": true,
+      "cleaner_inside": false,
+      "occupied_by": "B7133",
+      "assigned_to": "B7133",
+      "guest_name": "Daniel Gupta",
+      "blocked_until": null,
+      "dirty_since": null,
+      "reason": null
+    },
+    "301": {
+      "floor": 3,
+      "type": "single",
+      "status": "blocked",
+      "tags": [],
+      "clean": true,
+      "cleaner_inside": false,
+      "occupied_by": null,
+      "assigned_to": null,
+      "guest_name": null,
+      "blocked_until": null,
+      "dirty_since": null,
+      "reason": "notice: lift floor restriction"
+    },
+    "302": {
+      "floor": 3,
+      "type": "single",
+      "status": "blocked",
+      "tags": [],
+      "clean": true,
+      "cleaner_inside": false,
+      "occupied_by": null,
+      "assigned_to": null,
+      "guest_name": null,
+      "blocked_until": null,
+      "dirty_since": null,
+      "reason": "notice: lift floor restriction"
+    },
+    "303": {
+      "floor": 3,
+      "type": "double",
+      "status": "blocked",
+      "tags": [],
+      "clean": true,
+      "cleaner_inside": false,
+      "occupied_by": null,
+      "assigned_to": null,
+      "guest_name": null,
+      "blocked_until": null,
+      "dirty_since": null,
+      "reason": "notice: lift floor restriction"
+    },
+    "304": {
+      "floor": 3,
+      "type": "double",
+      "status": "blocked",
+      "tags": [],
+      "clean": true,
+      "cleaner_inside": false,
+      "occupied_by": null,
+      "assigned_to": null,
+      "guest_name": null,
+      "blocked_until": null,
+      "dirty_since": null,
+      "reason": "notice: lift floor restriction"
+    },
+    "305": {
+      "floor": 3,
+      "type": "family",
+      "status": "blocked",
+      "tags": [],
+      "clean": true,
+      "cleaner_inside": false,
+      "occupied_by": null,
+      "assigned_to": null,
+      "guest_name": null,
+      "blocked_until": null,
+      "dirty_since": null,
+      "reason": "notice: lift floor restriction"
+    },
+    "401": {
+      "floor": 4,
+      "type": "single",
+      "status": "blocked",
+      "tags": [],
+      "clean": true,
+      "cleaner_inside": false,
+      "occupied_by": null,
+      "assigned_to": null,
+      "guest_name": null,
+      "blocked_until": null,
+      "dirty_since": null,
+      "reason": "notice: lift floor restriction"
+    },
+    "402": {
+      "floor": 4,
+      "type": "single",
+      "status": "blocked",
+      "tags": [],
+      "clean": true,
+      "cleaner_inside": false,
+      "occupied_by": null,
+      "assigned_to": null,
+      "guest_name": null,
+      "blocked_until": null,
+      "dirty_since": null,
+      "reason": "notice: lift floor restriction"
+    },
+    "403": {
+      "floor": 4,
+      "type": "double",
+      "status": "blocked",
+      "tags": [],
+      "clean": true,
+      "cleaner_inside": false,
+      "occupied_by": null,
+      "assigned_to": null,
+      "guest_name": null,
+      "blocked_until": null,
+      "dirty_since": null,
+      "reason": "notice: lift floor restriction"
+    },
+    "404": {
+      "floor": 4,
+      "type": "double",
+      "status": "blocked",
+      "tags": [],
+      "clean": true,
+      "cleaner_inside": false,
+      "occupied_by": null,
+      "assigned_to": null,
+      "guest_name": null,
+      "blocked_until": null,
+      "dirty_since": null,
+      "reason": "notice: lift floor restriction"
+    },
+    "405": {
+      "floor": 4,
+      "type": "family",
+      "status": "blocked",
+      "tags": [],
+      "clean": true,
+      "cleaner_inside": false,
+      "occupied_by": null,
+      "assigned_to": null,
+      "guest_name": null,
+      "blocked_until": null,
+      "dirty_since": null,
+      "reason": "notice: lift floor restriction"
+    }
+  },
+  "decisions": [
+    {
+      "hotel_time": "12:20",
+      "action": "ASSIGN",
+      "booking": "B7244",
+      "room": 403,
+      "why": "size>=2,exact_type(double)",
+      "rejected": {
+        "taken_this_tick": [
+          "102",
+          "202",
+          "205",
+          "302",
+          "305",
+          "405"
+        ],
+        "too_small(single<double)": [
+          "101",
+          "201",
+          "301",
+          "401",
+          "402"
+        ]
+      }
+    },
+    {
+      "hotel_time": "12:36",
+      "action": "ASSIGN",
+      "booking": "B7243",
+      "room": 201,
+      "why": "size>=1,exact_type(single),allowed_floor(2),prefer_low",
+      "rejected": {
+        "floor_3_not_in_[1, 2]": [
+          "301",
+          "303",
+          "304"
+        ],
+        "floor_4_not_in_[1, 2]": [
+          "401",
+          "402",
+          "404"
+        ],
+        "taken_this_tick": [
+          "102",
+          "202",
+          "205",
+          "302",
+          "305",
+          "403",
+          "405"
+        ]
+      }
+    },
+    {
+      "hotel_time": "12:55",
+      "action": "ASSIGN",
+      "booking": "B7236",
+      "room": 401,
+      "why": "size>=1,exact_type(single)",
+      "rejected": {
+        "taken_this_tick": [
+          "102",
+          "201",
+          "202",
+          "205",
+          "302",
+          "305",
+          "403",
+          "405"
+        ]
+      }
+    },
+    {
+      "hotel_time": "13:05",
+      "action": "ASSIGN",
+      "booking": "B7228",
+      "room": 404,
+      "why": "size>=2,exact_type(double),allowed_floor(4),prefer_high",
+      "rejected": {
+        "floor_1_not_in_[3, 4]": [
+          "103",
+          "104",
+          "105"
+        ],
+        "floor_2_not_in_[3, 4]": [
+          "203",
+          "204"
+        ],
+        "taken_this_tick": [
+          "102",
+          "201",
+          "202",
+          "205",
+          "302",
+          "305",
+          "401",
+          "403",
+          "405"
+        ],
+        "too_small(single<double)": [
+          "101",
+          "301",
+          "402"
+        ]
+      }
+    },
+    {
+      "hotel_time": "13:15",
+      "action": "ASSIGN",
+      "booking": "B7211",
+      "room": 105,
+      "why": "size>=3,step_free->floor1,exact_type(family),prefer_high",
+      "rejected": {
+        "taken_this_tick": [
+          "102",
+          "201",
+          "202",
+          "205",
+          "302",
+          "305",
+          "403",
+          "404",
+          "405"
+        ],
+        "too_small(double<family)": [
+          "103",
+          "104",
+          "203",
+          "204",
+          "303",
+          "304"
+        ],
+        "too_small(single<family)": [
+          "101",
+          "301",
+          "401",
+          "402"
+        ]
+      }
+    },
+    {
+      "hotel_time": "13:25",
+      "action": "ASSIGN",
+      "booking": "B7249",
+      "room": 101,
+      "why": "size>=1,step_free->floor1,exact_type(single)",
+      "rejected": {
+        "not_floor_1(step_free)": [
+          "203",
+          "204",
+          "301",
+          "303",
+          "304",
+          "401",
+          "402"
+        ],
+        "taken_this_tick": [
+          "102",
+          "105",
+          "201",
+          "202",
+          "205",
+          "302",
+          "305",
+          "403",
+          "404",
+          "405"
+        ]
+      }
+    },
+    {
+      "hotel_time": "13:54",
+      "action": "ASSIGN",
+      "booking": "B7130",
+      "room": 105,
+      "why": "size>=3,same_type_vacate(family)",
+      "rejected": {
+        "blocked": [
+          "301",
+          "302",
+          "303",
+          "304",
+          "305",
+          "401",
+          "402",
+          "403",
+          "404",
+          "405"
+        ],
+        "taken_this_tick": [
+          "102",
+          "202",
+          "205"
+        ],
+        "too_small(double<family)": [
+          "103",
+          "104",
+          "203",
+          "204"
+        ],
+        "too_small(single<family)": [
+          "101",
+          "201"
+        ]
+      }
+    },
+    {
+      "hotel_time": "13:54",
+      "action": "ASSIGN",
+      "booking": "B7244",
+      "room": 203,
+      "why": "size>=2,same_type_vacate(double)",
+      "rejected": {
+        "blocked": [
+          "301",
+          "302",
+          "303",
+          "304",
+          "305",
+          "401",
+          "402",
+          "403",
+          "404",
+          "405"
+        ],
+        "taken_this_tick": [
+          "102",
+          "105",
+          "202",
+          "205"
+        ],
+        "too_small(single<double)": [
+          "101",
+          "201"
+        ]
+      }
+    },
+    {
+      "hotel_time": "13:54",
+      "action": "ASSIGN",
+      "booking": "B7142",
+      "room": 201,
+      "why": "size>=1,same_type_vacate(single)",
+      "rejected": {
+        "blocked": [
+          "301",
+          "302",
+          "303",
+          "304",
+          "305",
+          "401",
+          "402",
+          "403",
+          "404",
+          "405"
+        ],
+        "taken_this_tick": [
+          "102",
+          "105",
+          "202",
+          "203",
+          "205"
+        ]
+      }
+    },
+    {
+      "hotel_time": "13:54",
+      "action": "ASSIGN",
+      "booking": "B7243",
+      "room": 204,
+      "why": "size>=1,upgrade(+1),allowed_floor(2),prefer_low",
+      "rejected": {
+        "blocked": [
+          "301",
+          "302",
+          "303",
+          "304",
+          "305",
+          "401",
+          "402",
+          "403",
+          "404",
+          "405"
+        ],
+        "taken_this_tick": [
+          "102",
+          "105",
+          "201",
+          "202",
+          "203",
+          "205"
+        ]
+      }
+    },
+    {
+      "hotel_time": "13:54",
+      "action": "ASSIGN",
+      "booking": "B7228",
+      "room": 103,
+      "why": "size>=2,exact_type(double),RELAXED_FLOOR(1),prefer_high",
+      "rejected": {
+        "blocked": [
+          "301",
+          "302",
+          "303",
+          "304",
+          "305",
+          "401",
+          "402",
+          "403",
+          "404",
+          "405"
+        ],
+        "floor_1_not_in_[3, 4]": [
+          "103",
+          "104"
+        ],
+        "taken_this_tick": [
+          "102",
+          "105",
+          "201",
+          "202",
+          "203",
+          "204",
+          "205"
+        ],
+        "too_small(single<double)": [
+          "101"
+        ]
+      }
+    },
+    {
+      "hotel_time": "14:10",
+      "action": "HOLD",
+      "booking": "B7133",
+      "room": 205,
+      "why": "size>=3,same_type_vacate(family),hold_until_clean",
+      "rejected": {
+        "blocked": [
+          "301",
+          "302",
+          "303",
+          "304",
+          "305",
+          "401",
+          "402",
+          "403",
+          "404",
+          "405"
+        ],
+        "taken_this_tick": [
+          "102",
+          "105",
+          "201",
+          "202",
+          "203",
+          "204"
+        ],
+        "too_small(double<family)": [
+          "103",
+          "104"
+        ],
+        "too_small(single<family)": [
+          "101"
+        ]
+      }
+    },
+    {
+      "hotel_time": "14:12",
+      "action": "HOLD",
+      "booking": "B7133",
+      "room": 205,
+      "why": "size>=3,same_type_vacate(family),hold_until_clean",
+      "rejected": {
+        "blocked": [
+          "301",
+          "302",
+          "303",
+          "304",
+          "305",
+          "401",
+          "402",
+          "403",
+          "404",
+          "405"
+        ],
+        "taken_this_tick": [
+          "102",
+          "105",
+          "201",
+          "202",
+          "203",
+          "204"
+        ],
+        "too_small(double<family)": [
+          "103",
+          "104"
+        ],
+        "too_small(single<family)": [
+          "101"
+        ]
+      }
+    },
+    {
+      "hotel_time": "14:13",
+      "action": "HOLD",
+      "booking": "B7133",
+      "room": 205,
+      "why": "size>=3,same_type_vacate(family),hold_until_clean",
+      "rejected": {
+        "blocked": [
+          "301",
+          "302",
+          "303",
+          "304",
+          "305",
+          "401",
+          "402",
+          "403",
+          "404",
+          "405"
+        ],
+        "taken_this_tick": [
+          "102",
+          "105",
+          "201",
+          "202",
+          "203",
+          "204"
+        ],
+        "too_small(double<family)": [
+          "103",
+          "104"
+        ],
+        "too_small(single<family)": [
+          "101"
+        ]
+      }
+    },
+    {
+      "hotel_time": "14:14",
+      "action": "HOLD",
+      "booking": "B7133",
+      "room": 205,
+      "why": "size>=3,same_type_vacate(family),hold_until_clean",
+      "rejected": {
+        "blocked": [
+          "301",
+          "302",
+          "303",
+          "304",
+          "305",
+          "401",
+          "402",
+          "403",
+          "404",
+          "405"
+        ],
+        "taken_this_tick": [
+          "102",
+          "105",
+          "201",
+          "202",
+          "203",
+          "204"
+        ],
+        "too_small(double<family)": [
+          "103",
+          "104"
+        ],
+        "too_small(single<family)": [
+          "101"
+        ]
+      }
+    },
+    {
+      "hotel_time": "14:17",
+      "action": "HOLD",
+      "booking": "B7133",
+      "room": 205,
+      "why": "size>=3,same_type_vacate(family),hold_until_clean",
+      "rejected": {
+        "blocked": [
+          "301",
+          "302",
+          "303",
+          "304",
+          "305",
+          "401",
+          "402",
+          "403",
+          "404",
+          "405"
+        ],
+        "taken_this_tick": [
+          "102",
+          "105",
+          "201",
+          "202",
+          "203",
+          "204"
+        ],
+        "too_small(double<family)": [
+          "103",
+          "104"
+        ],
+        "too_small(single<family)": [
+          "101"
+        ]
+      }
+    },
+    {
+      "hotel_time": "14:18",
+      "action": "HOLD",
+      "booking": "B7133",
+      "room": 205,
+      "why": "size>=3,same_type_vacate(family),hold_until_clean",
+      "rejected": {
+        "blocked": [
+          "301",
+          "302",
+          "303",
+          "304",
+          "305",
+          "401",
+          "402",
+          "403",
+          "404",
+          "405"
+        ],
+        "taken_this_tick": [
+          "102",
+          "105",
+          "201",
+          "202",
+          "203",
+          "204"
+        ],
+        "too_small(double<family)": [
+          "103",
+          "104"
+        ],
+        "too_small(single<family)": [
+          "101"
+        ]
+      }
+    },
+    {
+      "hotel_time": "14:21",
+      "action": "HOLD",
+      "booking": "B7133",
+      "room": 205,
+      "why": "size>=3,same_type_vacate(family),hold_until_clean",
+      "rejected": {
+        "blocked": [
+          "301",
+          "302",
+          "303",
+          "304",
+          "305",
+          "401",
+          "402",
+          "403",
+          "404",
+          "405"
+        ],
+        "taken_this_tick": [
+          "102",
+          "105",
+          "201",
+          "202",
+          "203",
+          "204"
+        ],
+        "too_small(double<family)": [
+          "103",
+          "104"
+        ],
+        "too_small(single<family)": [
+          "101"
+        ]
+      }
+    },
+    {
+      "hotel_time": "14:22",
+      "action": "HOLD",
+      "booking": "B7133",
+      "room": 205,
+      "why": "size>=3,same_type_vacate(family),hold_until_clean",
+      "rejected": {
+        "blocked": [
+          "301",
+          "302",
+          "303",
+          "304",
+          "305",
+          "401",
+          "402",
+          "403",
+          "404",
+          "405"
+        ],
+        "taken_this_tick": [
+          "102",
+          "105",
+          "201",
+          "202",
+          "203",
+          "204"
+        ],
+        "too_small(double<family)": [
+          "103",
+          "104"
+        ],
+        "too_small(single<family)": [
+          "101"
+        ]
+      }
+    },
+    {
+      "hotel_time": "14:23",
+      "action": "HOLD",
+      "booking": "B7133",
+      "room": 205,
+      "why": "size>=3,same_type_vacate(family),hold_until_clean",
+      "rejected": {
+        "blocked": [
+          "301",
+          "302",
+          "303",
+          "304",
+          "305",
+          "401",
+          "402",
+          "403",
+          "404",
+          "405"
+        ],
+        "taken_this_tick": [
+          "102",
+          "105",
+          "201",
+          "202",
+          "203",
+          "204"
+        ],
+        "too_small(double<family)": [
+          "103",
+          "104"
+        ],
+        "too_small(single<family)": [
+          "101"
+        ]
+      }
+    },
+    {
+      "hotel_time": "14:26",
+      "action": "HOLD",
+      "booking": "B7133",
+      "room": 205,
+      "why": "size>=3,same_type_vacate(family),hold_until_clean",
+      "rejected": {
+        "blocked": [
+          "301",
+          "302",
+          "303",
+          "304",
+          "305",
+          "401",
+          "402",
+          "403",
+          "404",
+          "405"
+        ],
+        "taken_this_tick": [
+          "102",
+          "105",
+          "201",
+          "202",
+          "203",
+          "204"
+        ],
+        "too_small(double<family)": [
+          "103",
+          "104"
+        ],
+        "too_small(single<family)": [
+          "101"
+        ]
+      }
+    },
+    {
+      "hotel_time": "14:29",
+      "action": "HOLD",
+      "booking": "B7133",
+      "room": 205,
+      "why": "size>=3,same_type_vacate(family),hold_until_clean",
+      "rejected": {
+        "blocked": [
+          "301",
+          "302",
+          "303",
+          "304",
+          "305",
+          "401",
+          "402",
+          "403",
+          "404",
+          "405"
+        ],
+        "taken_this_tick": [
+          "102",
+          "105",
+          "201",
+          "202",
+          "203",
+          "204"
+        ],
+        "too_small(double<family)": [
+          "103",
+          "104"
+        ],
+        "too_small(single<family)": [
+          "101"
+        ]
+      }
+    },
+    {
+      "hotel_time": "14:30",
+      "action": "HOLD",
+      "booking": "B7133",
+      "room": 205,
+      "why": "size>=3,same_type_vacate(family),hold_until_clean",
+      "rejected": {
+        "blocked": [
+          "301",
+          "302",
+          "303",
+          "304",
+          "305",
+          "401",
+          "402",
+          "403",
+          "404",
+          "405"
+        ],
+        "taken_this_tick": [
+          "102",
+          "105",
+          "201",
+          "202",
+          "203",
+          "204"
+        ],
+        "too_small(double<family)": [
+          "103",
+          "104"
+        ],
+        "too_small(single<family)": [
+          "101"
+        ]
+      }
+    },
+    {
+      "hotel_time": "14:31",
+      "action": "HOLD",
+      "booking": "B7133",
+      "room": 205,
+      "why": "size>=3,same_type_vacate(family),hold_until_clean",
+      "rejected": {
+        "blocked": [
+          "301",
+          "302",
+          "303",
+          "304",
+          "305",
+          "401",
+          "402",
+          "403",
+          "404",
+          "405"
+        ],
+        "taken_this_tick": [
+          "102",
+          "103",
+          "105",
+          "201",
+          "202",
+          "203",
+          "204"
+        ],
+        "too_small(double<family)": [
+          "104"
+        ],
+        "too_small(single<family)": [
+          "101"
+        ]
+      }
+    },
+    {
+      "hotel_time": "14:32",
+      "action": "HOLD",
+      "booking": "B7133",
+      "room": 205,
+      "why": "size>=3,same_type_vacate(family),hold_until_clean",
+      "rejected": {
+        "blocked": [
+          "301",
+          "302",
+          "303",
+          "304",
+          "305",
+          "401",
+          "402",
+          "403",
+          "404",
+          "405"
+        ],
+        "taken_this_tick": [
+          "102",
+          "103",
+          "105",
+          "201",
+          "202",
+          "203",
+          "204"
+        ],
+        "too_small(double<family)": [
+          "104"
+        ],
+        "too_small(single<family)": [
+          "101"
+        ]
+      }
+    },
+    {
+      "hotel_time": "14:36",
+      "action": "HOLD",
+      "booking": "B7133",
+      "room": 205,
+      "why": "size>=3,same_type_vacate(family),hold_until_clean",
+      "rejected": {
+        "blocked": [
+          "301",
+          "302",
+          "303",
+          "304",
+          "305",
+          "401",
+          "402",
+          "403",
+          "404",
+          "405"
+        ],
+        "taken_this_tick": [
+          "102",
+          "103",
+          "105",
+          "201",
+          "202",
+          "203",
+          "204"
+        ],
+        "too_small(double<family)": [
+          "104"
+        ],
+        "too_small(single<family)": [
+          "101"
+        ]
+      }
+    },
+    {
+      "hotel_time": "14:37",
+      "action": "HOLD",
+      "booking": "B7133",
+      "room": 205,
+      "why": "size>=3,same_type_vacate(family),hold_until_clean",
+      "rejected": {
+        "blocked": [
+          "301",
+          "302",
+          "303",
+          "304",
+          "305",
+          "401",
+          "402",
+          "403",
+          "404",
+          "405"
+        ],
+        "taken_this_tick": [
+          "102",
+          "103",
+          "105",
+          "201",
+          "202",
+          "203",
+          "204"
+        ],
+        "too_small(double<family)": [
+          "104"
+        ],
+        "too_small(single<family)": [
+          "101"
+        ]
+      }
+    },
+    {
+      "hotel_time": "14:38",
+      "action": "HOLD",
+      "booking": "B7133",
+      "room": 205,
+      "why": "size>=3,same_type_vacate(family),hold_until_clean",
+      "rejected": {
+        "blocked": [
+          "301",
+          "302",
+          "303",
+          "304",
+          "305",
+          "401",
+          "402",
+          "403",
+          "404",
+          "405"
+        ],
+        "taken_this_tick": [
+          "102",
+          "103",
+          "105",
+          "201",
+          "202",
+          "203",
+          "204"
+        ],
+        "too_small(double<family)": [
+          "104"
+        ],
+        "too_small(single<family)": [
+          "101"
+        ]
+      }
+    },
+    {
+      "hotel_time": "14:39",
+      "action": "HOLD",
+      "booking": "B7133",
+      "room": 205,
+      "why": "size>=3,same_type_vacate(family),hold_until_clean",
+      "rejected": {
+        "blocked": [
+          "301",
+          "302",
+          "303",
+          "304",
+          "305",
+          "401",
+          "402",
+          "403",
+          "404",
+          "405"
+        ],
+        "taken_this_tick": [
+          "102",
+          "103",
+          "105",
+          "201",
+          "202",
+          "203",
+          "204"
+        ],
+        "too_small(double<family)": [
+          "104"
+        ],
+        "too_small(single<family)": [
+          "101"
+        ]
+      }
+    },
+    {
+      "hotel_time": "14:40",
+      "action": "HOLD",
+      "booking": "B7133",
+      "room": 205,
+      "why": "size>=3,same_type_vacate(family),hold_until_clean",
+      "rejected": {
+        "blocked": [
+          "301",
+          "302",
+          "303",
+          "304",
+          "305",
+          "401",
+          "402",
+          "403",
+          "404",
+          "405"
+        ],
+        "taken_this_tick": [
+          "102",
+          "103",
+          "105",
+          "201",
+          "202",
+          "203",
+          "204"
+        ],
+        "too_small(double<family)": [
+          "104"
+        ],
+        "too_small(single<family)": [
+          "101"
+        ]
+      }
+    },
+    {
+      "hotel_time": "14:43",
+      "action": "HOLD",
+      "booking": "B7133",
+      "room": 205,
+      "why": "size>=3,same_type_vacate(family),hold_until_clean",
+      "rejected": {
+        "blocked": [
+          "301",
+          "302",
+          "303",
+          "304",
+          "305",
+          "401",
+          "402",
+          "403",
+          "404",
+          "405"
+        ],
+        "taken_this_tick": [
+          "102",
+          "103",
+          "105",
+          "201",
+          "202",
+          "203",
+          "204"
+        ],
+        "too_small(double<family)": [
+          "104"
+        ],
+        "too_small(single<family)": [
+          "101"
+        ]
+      }
+    },
+    {
+      "hotel_time": "14:44",
+      "action": "HOLD",
+      "booking": "B7133",
+      "room": 205,
+      "why": "size>=3,same_type_vacate(family),hold_until_clean",
+      "rejected": {
+        "blocked": [
+          "301",
+          "302",
+          "303",
+          "304",
+          "305",
+          "401",
+          "402",
+          "403",
+          "404",
+          "405"
+        ],
+        "taken_this_tick": [
+          "102",
+          "103",
+          "105",
+          "201",
+          "202",
+          "203",
+          "204"
+        ],
+        "too_small(double<family)": [
+          "104"
+        ],
+        "too_small(single<family)": [
+          "101"
+        ]
+      }
+    },
+    {
+      "hotel_time": "14:45",
+      "action": "HOLD",
+      "booking": "B7133",
+      "room": 205,
+      "why": "size>=3,same_type_vacate(family),hold_until_clean",
+      "rejected": {
+        "blocked": [
+          "301",
+          "302",
+          "303",
+          "304",
+          "305",
+          "401",
+          "402",
+          "403",
+          "404",
+          "405"
+        ],
+        "taken_this_tick": [
+          "102",
+          "103",
+          "105",
+          "201",
+          "202",
+          "203",
+          "204"
+        ],
+        "too_small(double<family)": [
+          "104"
+        ],
+        "too_small(single<family)": [
+          "101"
+        ]
+      }
+    },
+    {
+      "hotel_time": "14:45",
+      "action": "ASSIGN",
+      "booking": "B7225",
+      "room": 104,
+      "why": "size>=1,upgrade(+1),prefer_high",
+      "rejected": {
+        "blocked": [
+          "301",
+          "302",
+          "303",
+          "304",
+          "305",
+          "401",
+          "402",
+          "403",
+          "404",
+          "405"
+        ],
+        "taken_this_tick": [
+          "101",
+          "102",
+          "103",
+          "105",
+          "201",
+          "202",
+          "203",
+          "204",
+          "205"
+        ]
+      }
+    },
+    {
+      "hotel_time": "14:48",
+      "action": "HOLD",
+      "booking": "B7133",
+      "room": 205,
+      "why": "size>=3,same_type_vacate(family),hold_until_clean",
+      "rejected": {
+        "blocked": [
+          "301",
+          "302",
+          "303",
+          "304",
+          "305",
+          "401",
+          "402",
+          "403",
+          "404",
+          "405"
+        ],
+        "taken_this_tick": [
+          "102",
+          "103",
+          "105",
+          "201",
+          "202",
+          "203",
+          "204"
+        ],
+        "too_small(double<family)": [
+          "104"
+        ],
+        "too_small(single<family)": [
+          "101"
+        ]
+      }
+    },
+    {
+      "hotel_time": "14:49",
+      "action": "HOLD",
+      "booking": "B7133",
+      "room": 205,
+      "why": "size>=3,same_type_vacate(family),hold_until_clean",
+      "rejected": {
+        "blocked": [
+          "301",
+          "302",
+          "303",
+          "304",
+          "305",
+          "401",
+          "402",
+          "403",
+          "404",
+          "405"
+        ],
+        "taken_this_tick": [
+          "102",
+          "103",
+          "105",
+          "201",
+          "202",
+          "203",
+          "204"
+        ],
+        "too_small(double<family)": [
+          "104"
+        ],
+        "too_small(single<family)": [
+          "101"
+        ]
+      }
+    },
+    {
+      "hotel_time": "14:52",
+      "action": "HOLD",
+      "booking": "B7133",
+      "room": 205,
+      "why": "size>=3,same_type_vacate(family),hold_until_clean",
+      "rejected": {
+        "blocked": [
+          "301",
+          "302",
+          "303",
+          "304",
+          "305",
+          "401",
+          "402",
+          "403",
+          "404",
+          "405"
+        ],
+        "taken_this_tick": [
+          "102",
+          "103",
+          "105",
+          "201",
+          "202",
+          "203",
+          "204"
+        ],
+        "too_small(double<family)": [
+          "104"
+        ],
+        "too_small(single<family)": [
+          "101"
+        ]
+      }
+    },
+    {
+      "hotel_time": "14:53",
+      "action": "HOLD",
+      "booking": "B7133",
+      "room": 205,
+      "why": "size>=3,same_type_vacate(family),hold_until_clean",
+      "rejected": {
+        "blocked": [
+          "301",
+          "302",
+          "303",
+          "304",
+          "305",
+          "401",
+          "402",
+          "403",
+          "404",
+          "405"
+        ],
+        "taken_this_tick": [
+          "102",
+          "103",
+          "105",
+          "201",
+          "202",
+          "203",
+          "204"
+        ],
+        "too_small(double<family)": [
+          "104"
+        ],
+        "too_small(single<family)": [
+          "101"
+        ]
+      }
+    },
+    {
+      "hotel_time": "14:54",
+      "action": "HOLD",
+      "booking": "B7133",
+      "room": 205,
+      "why": "size>=3,same_type_vacate(family),hold_until_clean",
+      "rejected": {
+        "blocked": [
+          "301",
+          "302",
+          "303",
+          "304",
+          "305",
+          "401",
+          "402",
+          "403",
+          "404",
+          "405"
+        ],
+        "taken_this_tick": [
+          "102",
+          "103",
+          "105",
+          "201",
+          "202",
+          "203",
+          "204"
+        ],
+        "too_small(double<family)": [
+          "104"
+        ],
+        "too_small(single<family)": [
+          "101"
+        ]
+      }
+    },
+    {
+      "hotel_time": "14:55",
+      "action": "HOLD",
+      "booking": "B7133",
+      "room": 205,
+      "why": "size>=3,same_type_vacate(family),hold_until_clean",
+      "rejected": {
+        "blocked": [
+          "301",
+          "302",
+          "303",
+          "304",
+          "305",
+          "401",
+          "402",
+          "403",
+          "404",
+          "405"
+        ],
+        "taken_this_tick": [
+          "102",
+          "103",
+          "105",
+          "201",
+          "202",
+          "203",
+          "204"
+        ],
+        "too_small(double<family)": [
+          "104"
+        ],
+        "too_small(single<family)": [
+          "101"
+        ]
+      }
+    },
+    {
+      "hotel_time": "14:57",
+      "action": "ASSIGN",
+      "booking": "B7133",
+      "room": 205,
+      "why": "size>=3,same_type_vacate(family)",
+      "rejected": {
+        "blocked": [
+          "301",
+          "302",
+          "303",
+          "304",
+          "305",
+          "401",
+          "402",
+          "403",
+          "404",
+          "405"
+        ],
+        "taken_this_tick": [
+          "102",
+          "103",
+          "105",
+          "201",
+          "202",
+          "203",
+          "204"
+        ],
+        "too_small(double<family)": [
+          "104"
+        ],
+        "too_small(single<family)": [
+          "101"
+        ]
+      }
+    }
+  ]
+}

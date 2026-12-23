@@ -18,11 +18,12 @@ Runs a 20-room hotel through its API: assigns rooms, schedules cleaning and repa
 
 
 
-## Logs & Live Status
-- `hotel_run.log` — full run log including incoming guest messages, the agent's exact replies, room assignments, cleaning, repairs, and notices.
-- `room_status.json` — live JSON snapshot of every room's status (floor, type, clean/dirty, occupant, assigned booking, blocked, cleaning, and repair state), updated every tick.
+## Agents & Architecture
+- `hotel_agent.py` — **Recommended deterministic-core agent** (single-instance lock, pre-mutation `/rooms` refresh, `children` + `step_free` + lower-floor conservation solver, deterministic tie-breaking, `hotel_deterministic.log`, and `state_map.json`).
+- `SYSTEM_DESIGN.md` — System architecture, 5-tier constraint hierarchy, failure-mode fixes, and explicit engineering trade-offs.
+- `agent.py` — Original baseline agent (`hotel_run.log` / `room_status.json`).
 
 ## PowerShell example
     $env:HOTEL_KEY="your_hotel_key"
     $env:GROQ_API_KEY="your_groq_key"
-    python agent.py
+    python hotel_agent.py

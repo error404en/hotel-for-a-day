@@ -2,5 +2,11 @@ run.log
 .env
 __pycache__/
 *.tmp
+*.lock
 test run.md
+analysis.md
+problem statement.txt
+
+
+
 

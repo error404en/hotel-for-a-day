@@ -1,0 +1,15 @@
+{
+  "hotel_time": null,
+  "updated_at": null,
+  "notice": {
+    "active_texts": [],
+    "blocked_rooms": [],
+    "vacate": false,
+    "unblock_at": null,
+    "max_cleaners": null,
+    "repairer_available": true
+  },
+  "repairs_queue": [],
+  "repairing": {},
+  "rooms": {}
+}

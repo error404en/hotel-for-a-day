@@ -1,0 +1,6 @@
+run.log
+.env
+__pycache__/
+*.tmp
+test run.md
+
